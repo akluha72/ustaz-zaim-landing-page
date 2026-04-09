@@ -1,0 +1,74 @@
+// =============================================
+// FOOTER
+// =============================================
+
+.footer {
+  background-color: $green-dark;
+  padding: $space-12 0;
+
+  &__container {
+    max-width: $container-max;
+    margin: 0 auto;
+    padding: 0 $space-5;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-4;
+
+    @media (min-width: $bp-md) {
+      padding: 0 $space-8;
+    }
+  }
+
+  &__brand {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+  }
+
+  &__brand-icon {
+    font-size: $font-size-2xl;
+    color: $green-light;
+    line-height: 1;
+  }
+
+  &__brand-name {
+    font-size: $font-size-xl;
+    font-weight: $font-weight-bold;
+    color: $white;
+    letter-spacing: -0.01em;
+  }
+
+  &__tagline {
+    font-size: $font-size-sm;
+    color: rgba($white, 0.6);
+    font-style: italic;
+    max-width: 400px;
+  }
+
+  &__divider {
+    width: 60px;
+    height: 1px;
+    background-color: rgba($white, 0.2);
+    margin: $space-2 0;
+  }
+
+  &__copy {
+    font-size: $font-size-xs;
+    color: rgba($white, 0.4);
+    line-height: $line-height-relaxed;
+  }
+
+  &__break {
+    display: block;
+
+    @media (min-width: $bp-md) {
+      display: inline;
+
+      &::before {
+        content: ' — ';
+      }
+    }
+  }
+}

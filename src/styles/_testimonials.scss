@@ -1,0 +1,129 @@
+// =============================================
+// TESTIMONIALS
+// =============================================
+
+.testimonials {
+  padding: $space-20 0;
+  background-color: $white;
+
+  &__container {
+    max-width: $container-max;
+    margin: 0 auto;
+    padding: 0 $space-5;
+
+    @media (min-width: $bp-md) {
+      padding: 0 $space-8;
+    }
+  }
+
+  &__header {
+    text-align: center;
+    margin-bottom: $space-12;
+
+    .section-subtitle {
+      margin: 0 auto;
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $space-6;
+
+    @media (min-width: $bp-md) {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+}
+
+// =============================================
+// TESTIMONIAL CARD
+// =============================================
+
+.testimonial-card {
+  background-color: $gray-50;
+  border: 1px solid $border-color;
+  border-radius: $radius-2xl;
+  padding: $space-8;
+  display: flex;
+  flex-direction: column;
+  gap: $space-5;
+  transition: box-shadow $transition-base, transform $transition-base;
+  position: relative;
+
+  // Decorative quote mark
+  &::before {
+    content: '\201C';
+    position: absolute;
+    top: $space-4;
+    right: $space-6;
+    font-size: 5rem;
+    font-family: Georgia, serif;
+    color: $green-pale;
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  &:hover {
+    box-shadow: $shadow-lg;
+    transform: translateY(-3px);
+    border-color: $green-light;
+  }
+
+  &__stars {
+    font-size: $font-size-lg;
+    color: #F59E0B;
+    letter-spacing: 0.1em;
+  }
+
+  &__quote {
+    font-size: $font-size-base;
+    color: $text-secondary;
+    line-height: $line-height-relaxed;
+    font-style: italic;
+    flex: 1;
+    quotes: none;
+    position: relative;
+    z-index: 1;
+  }
+
+  &__author {
+    display: flex;
+    align-items: center;
+    gap: $space-4;
+    padding-top: $space-4;
+    border-top: 1px solid $border-color;
+  }
+
+  &__avatar {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, $green-base, $green-mid);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-bold;
+    color: $white;
+    letter-spacing: 0.05em;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  &__name {
+    font-size: $font-size-base;
+    font-weight: $font-weight-semibold;
+    color: $text-primary;
+  }
+
+  &__school {
+    font-size: $font-size-xs;
+    color: $text-muted;
+  }
+}

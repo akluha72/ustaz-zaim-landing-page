@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ms">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Kelas tuisyen Pengajian Islam SPM - Syariah Islamiyyah & Tasawwur Islam. Bersama Ustaz Zaim, pakar dalam bidang pengajian Islam." />
+    <title>Ustaz Zaim — Tuisyen Pengajian Islam SPM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/main.scss" />
+  </head>
+  <body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+      <div class="navbar__container">
+        <a href="#" class="navbar__brand">
+          <span class="navbar__brand-icon">☪</span>
+          <span class="navbar__brand-name">Ustaz Zaim</span>
+        </a>
+        <button class="navbar__cta" onclick="document.getElementById('daftar').scrollIntoView({behavior:'smooth'})">
+          Daftar Sekarang
+        </button>
+      </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__container">
+        <div class="hero__badge">✦ Tuisyen SPM Pengajian Islam</div>
+        <h1 class="hero__headline">
+          Kuasai <span class="hero__highlight">Syariah &amp; Tasawwur</span><br />
+          Capai Gred A Bersama Ustaz Zaim
+        </h1>
+        <p class="hero__subtext">
+          Program tuisyen intensif khusus untuk pelajar SPM. Kaedah pengajaran yang mudah difahami, modul eksklusif, dan bimbingan peribadi untuk memastikan kejayaan anda.
+        </p>
+        <div class="hero__cta-group">
+          <button class="btn btn--primary" onclick="document.getElementById('daftar').scrollIntoView({behavior:'smooth'})">
+            Daftar Sekarang — Percuma
+          </button>
+          <a href="#kenapa-kami" class="btn btn--outline">Ketahui Lebih Lanjut</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <span class="hero__stat-number">150+</span>
+            <span class="hero__stat-label">Pelajar Aktif</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-number">92%</span>
+            <span class="hero__stat-label">Kadar Gred A</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-number">★ 5.0</span>
+            <span class="hero__stat-label">Penilaian Pelajar</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-number">3 Tahun</span>
+            <span class="hero__stat-label">Pengalaman Mengajar</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SUBJECTS ===== -->
+    <section class="subjects" id="subjek">
+      <div class="subjects__container">
+        <div class="subjects__header">
+          <p class="section-label">Subjek Ditawarkan</p>
+          <h2 class="section-title">Dua Subjek Utama SPM</h2>
+          <p class="section-subtitle">Pilih subjek yang anda perlukan atau daftar untuk kedua-duanya dengan harga khas</p>
+        </div>
+        <div class="subjects__grid">
+
+          <!-- Card 1: Syariah Islamiyyah -->
+          <div class="subject-card subject-card--featured">
+            <div class="subject-card__badge subject-card__badge--popular">Paling Popular</div>
+            <div class="subject-card__icon">📖</div>
+            <h3 class="subject-card__title">Syariah Islamiyyah</h3>
+            <p class="subject-card__desc">
+              Liputan menyeluruh merangkumi Fiqh, Usul Fiqh, Muamalat, Jenayat, dan Kekeluargaan Islam. Pendekatan sistematik untuk memahami hukum-hakam Islam.
+            </p>
+            <ul class="subject-card__list">
+              <li>Nota ringkas & skema jawapan</li>
+              <li>Latihan soalan tahun lepas</li>
+              <li>Sesi soal jawab intensif</li>
+              <li>Mock exam sebelum SPM</li>
+            </ul>
+            <button class="btn btn--primary btn--full" onclick="document.getElementById('daftar').scrollIntoView({behavior:'smooth'})">
+              Daftar Subjek Ini
+            </button>
+          </div>
+
+          <!-- Card 2: Tasawwur Islam -->
+          <div class="subject-card">
+            <div class="subject-card__icon">🌙</div>
+            <h3 class="subject-card__title">Tasawwur Islam</h3>
+            <p class="subject-card__desc">
+              Pemahaman mendalam tentang worldview Islam, falsafah, akidah, dan cara hidup Islam yang komprehensif sesuai untuk peperiksaan SPM.
+            </p>
+            <ul class="subject-card__list">
+              <li>Peta minda & carta alir</li>
+              <li>Teknik hafalan berkesan</li>
+              <li>Analisis soalan esei</li>
+              <li>Bimbingan penulisan jawapan</li>
+            </ul>
+            <button class="btn btn--outline-dark btn--full" onclick="document.getElementById('daftar').scrollIntoView({behavior:'smooth'})">
+              Daftar Subjek Ini
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHY US ===== -->
+    <section class="why-us" id="kenapa-kami">
+      <div class="why-us__container">
+        <div class="why-us__header">
+          <p class="section-label">Kelebihan Kami</p>
+          <h2 class="section-title">Kenapa Pilih Ustaz Zaim?</h2>
+          <p class="section-subtitle">Kami komited untuk memberikan pengalaman pembelajaran terbaik bagi setiap pelajar</p>
+        </div>
+        <div class="why-us__grid">
+
+          <div class="feature-item">
+            <div class="feature-item__icon">🎯</div>
+            <div class="feature-item__content">
+              <h4 class="feature-item__title">Fokus SPM 100%</h4>
+              <p class="feature-item__subtitle">Silibus diselaraskan sepenuhnya dengan format dan kehendak peperiksaan SPM terkini</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-item__icon">📝</div>
+            <div class="feature-item__content">
+              <h4 class="feature-item__title">Modul Eksklusif</h4>
+              <p class="feature-item__subtitle">Nota & soalan latihan disediakan khas oleh Ustaz Zaim berdasarkan pengalaman bertahun-tahun</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-item__icon">👥</div>
+            <div class="feature-item__content">
+              <h4 class="feature-item__title">Kelas Kecil & Peribadi</h4>
+              <p class="feature-item__subtitle">Bilangan pelajar terhad bagi memastikan setiap pelajar mendapat perhatian penuh</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-item__icon">💻</div>
+            <div class="feature-item__content">
+              <h4 class="feature-item__title">Pilihan Online & Fizikal</h4>
+              <p class="feature-item__subtitle">Fleksibel — belajar dari rumah secara atas talian atau hadir kelas secara bersemuka</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-item__icon">📊</div>
+            <div class="feature-item__content">
+              <h4 class="feature-item__title">Rekod Prestasi Terbukti</h4>
+              <p class="feature-item__subtitle">92% pelajar kami mencapai Gred A dalam SPM Pengajian Islam sejak tahun pertama beroperasi</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-item__icon">🤝</div>
+            <div class="feature-item__content">
+              <h4 class="feature-item__title">Sokongan Berterusan</h4>
+              <p class="feature-item__subtitle">Akses kepada Ustaz melalui WhatsApp untuk soal jawab di luar waktu kelas bila-bila masa</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MEET THE TUTOR ===== -->
+    <section class="tutor" id="ustaz">
+      <div class="tutor__container">
+        <div class="tutor__header">
+          <p class="section-label">Kenali Pengajar Anda</p>
+          <h2 class="section-title">Bersama Ustaz Yang Berpengalaman</h2>
+        </div>
+
+        <div class="tutor__body">
+
+          <!-- Profile Card -->
+          <div class="tutor__profile">
+            <div class="tutor__avatar">
+              <div class="tutor__avatar-circle">
+                <img src="src/zaim-profile-picture.jpeg" alt="Ustaz Zaim" class="tutor__avatar-img" />
+              </div>
+            </div>
+            <h3 class="tutor__name">Ustaz Zaim</h3>
+            <p class="tutor__title">Pengajar Pengajian Islam SPM</p>
+            <div class="tutor__badges">
+              <span class="badge badge--green">Syariah Islamiyyah</span>
+              <span class="badge badge--teal">Tasawwur Islam</span>
+              <span class="badge badge--outline">SPM Expert</span>
+            </div>
+          </div>
+
+          <!-- Timeline -->
+          <div class="tutor__timeline">
+            <h4 class="tutor__timeline-heading">Latar Belakang &amp; Pengalaman</h4>
+
+            <div class="timeline">
+
+              <div class="timeline__item timeline__item--active">
+                <div class="timeline__dot">
+                  <span class="timeline__pulse"></span>
+                </div>
+                <div class="timeline__content">
+                  <span class="timeline__tag">Semasa</span>
+                  <h5 class="timeline__title">Ijazah Pengajian Islam / Syariah</h5>
+                  <p class="timeline__desc">Sedang melanjutkan pengajian di peringkat ijazah dalam bidang Pengajian Islam dan Syariah di universiti tempatan, Malaysia.</p>
+                </div>
+              </div>
+
+              <div class="timeline__item timeline__item--active">
+                <div class="timeline__dot">
+                  <span class="timeline__pulse"></span>
+                </div>
+                <div class="timeline__content">
+                  <span class="timeline__tag">2 Tahun</span>
+                  <h5 class="timeline__title">Pengalaman Mengajar SPM</h5>
+                  <p class="timeline__desc">Telah mengajar subjek Syariah Islamiyyah dan Tasawwur Islam kepada lebih 150 pelajar SPM dengan rekod pencapaian cemerlang.</p>
+                </div>
+              </div>
+
+              <div class="timeline__item">
+                <div class="timeline__dot"></div>
+                <div class="timeline__content">
+                  <span class="timeline__tag">Asas</span>
+                  <h5 class="timeline__title">Latar Belakang Sekolah Agama</h5>
+                  <p class="timeline__desc">Mendapat pendidikan agama yang kukuh dari sekolah agama sejak kecil, membentuk asas ilmu Islam yang mendalam dan menyeluruh.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Credential Strip -->
+        <div class="tutor__credentials">
+          <div class="credential">
+            <span class="credential__number">150+</span>
+            <span class="credential__label">Pelajar Diajar</span>
+          </div>
+          <div class="credential">
+            <span class="credential__number">92%</span>
+            <span class="credential__label">Capai Gred A</span>
+          </div>
+          <div class="credential">
+            <span class="credential__number">3 Tahun</span>
+            <span class="credential__label">Mengajar SPM</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials" id="testimoni">
+      <div class="testimonials__container">
+        <div class="testimonials__header">
+          <p class="section-label">Apa Kata Mereka</p>
+          <h2 class="section-title">Testimoni Pelajar &amp; Ibu Bapa</h2>
+          <p class="section-subtitle">Kejayaan pelajar adalah kejayaan kami</p>
+        </div>
+        <div class="testimonials__grid">
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              "Saya sangat berterima kasih kepada Ustaz kerana cara pengajaran yang sabar dan mudah difahami. Daripada tidak faham langsung tentang Syariah, sekarang saya berjaya dapat A+ dalam SPM. Nota yang disediakan pun sangat membantu!"
+            </blockquote>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">AM</div>
+              <div class="testimonial-card__info">
+                <span class="testimonial-card__name">Aisyah Maisarah</span>
+                <span class="testimonial-card__school">SMK Taman Melawati, Kuala Lumpur</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              "Sebagai ibu bapa, saya risau anak saya tak faham Tasawwur Islam. Tapi selepas join kelas Ustaz Zaim, markah anak saya naik mendadak. Ustaz sangat dedikasi dan sentiasa balas soalan anak saya dalam WhatsApp. Sangat berbaloi!"
+            </blockquote>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">RH</div>
+              <div class="testimonial-card__info">
+                <span class="testimonial-card__name">Puan Rohani Hamid</span>
+                <span class="testimonial-card__school">Ibu Bapa Pelajar — SMK Subang Utama</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== REGISTRATION FORM ===== -->
+    <section class="register" id="daftar">
+      <div class="register__container">
+        <div class="register__header">
+          <p class="section-label">Pendaftaran</p>
+          <h2 class="section-title">Daftar Sekarang — Percuma!</h2>
+          <p class="section-subtitle">Isi borang di bawah dan kami akan menghubungi anda dalam masa 24 jam</p>
+        </div>
+
+        <div class="register__card">
+          <form class="register__form" id="registerForm" novalidate>
+
+            <div class="form-group">
+              <label class="form-label" for="nama">Nama Penuh <span class="required">*</span></label>
+              <input
+                class="form-input"
+                type="text"
+                id="nama"
+                name="nama"
+                placeholder="Contoh: Muhammad Izzat bin Ahmad"
+                autocomplete="name"
+              />
+              <span class="form-error" id="nama-error">Sila masukkan nama penuh anda.</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="telefon">Nombor Telefon <span class="required">*</span></label>
+              <input
+                class="form-input"
+                type="tel"
+                id="telefon"
+                name="telefon"
+                placeholder="Contoh: 0123456789"
+                autocomplete="tel"
+              />
+              <span class="form-error" id="telefon-error">Sila masukkan nombor telefon yang sah.</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="tingkatan">Tingkatan <span class="required">*</span></label>
+              <select class="form-input form-select" id="tingkatan" name="tingkatan">
+                <option value="">-- Pilih Tingkatan --</option>
+                <option value="4">Tingkatan 4</option>
+                <option value="5">Tingkatan 5</option>
+              </select>
+              <span class="form-error" id="tingkatan-error">Sila pilih tingkatan anda.</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Subjek Pilihan <span class="required">*</span></label>
+              <div class="checkbox-group">
+                <label class="checkbox-card" id="checkbox-syariah">
+                  <input type="checkbox" name="subjek" value="syariah" class="checkbox-card__input" />
+                  <span class="checkbox-card__icon">📖</span>
+                  <span class="checkbox-card__label">Syariah Islamiyyah</span>
+                  <span class="checkbox-card__tick">✓</span>
+                </label>
+                <label class="checkbox-card" id="checkbox-tasawwur">
+                  <input type="checkbox" name="subjek" value="tasawwur" class="checkbox-card__input" />
+                  <span class="checkbox-card__icon">🌙</span>
+                  <span class="checkbox-card__label">Tasawwur Islam</span>
+                  <span class="checkbox-card__tick">✓</span>
+                </label>
+              </div>
+              <span class="form-error" id="subjek-error">Sila pilih sekurang-kurangnya satu subjek.</span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="lokasi">Lokasi / Daerah</label>
+              <input
+                class="form-input"
+                type="text"
+                id="lokasi"
+                name="lokasi"
+                placeholder="Contoh: Petaling Jaya, Selangor"
+                autocomplete="address-level2"
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="mod">Mod Kelas <span class="required">*</span></label>
+              <select class="form-input form-select" id="mod" name="mod">
+                <option value="">-- Pilih Mod Kelas --</option>
+                <option value="online">Online (Zoom / Google Meet)</option>
+                <option value="offline">Fizikal (Bersemuka)</option>
+                <option value="kedua-dua">Kedua-dua (Hibrid)</option>
+              </select>
+              <span class="form-error" id="mod-error">Sila pilih mod kelas yang dikehendaki.</span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full btn--large">
+              Hantar Pendaftaran
+            </button>
+
+          </form>
+
+          <!-- Success Message -->
+          <div class="register__success" id="successMessage" style="display:none;">
+            <div class="register__success-icon">✅</div>
+            <h3 class="register__success-title">Pendaftaran Berjaya!</h3>
+            <p class="register__success-text">
+              Terima kasih! Pendaftaran anda telah diterima. Kami akan menghubungi anda melalui nombor telefon yang diberikan dalam masa <strong>24 jam</strong> untuk maklumat lanjut mengenai kelas. Semoga berjaya dalam pelajaran anda! 🌟
+            </p>
+            <p class="register__success-note">
+              Sebarang pertanyaan, sila hubungi kami melalui WhatsApp.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="footer">
+      <div class="footer__container">
+        <div class="footer__brand">
+          <span class="footer__brand-icon">☪</span>
+          <span class="footer__brand-name">Ustaz Zaim</span>
+        </div>
+        <p class="footer__tagline">Mendidik Generasi Muslim yang Berilmu &amp; Cemerlang</p>
+        <div class="footer__divider"></div>
+        <p class="footer__copy">
+          &copy; 2024 Ustaz Zaim. Hak Cipta Terpelihara. <br class="footer__break" />
+          Tuisyen Pengajian Islam SPM — Syariah Islamiyyah &amp; Tasawwur Islam
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>

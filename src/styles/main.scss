@@ -1,0 +1,16 @@
+// =============================================
+// MAIN SCSS ENTRY
+// Using @import so all partials share the same
+// variable scope without needing @use in each.
+// =============================================
+
+@import 'variables';
+@import 'base';
+@import 'navbar';
+@import 'hero';
+@import 'subjects';
+@import 'why-us';
+@import 'tutor';
+@import 'testimonials';
+@import 'register';
+@import 'footer';

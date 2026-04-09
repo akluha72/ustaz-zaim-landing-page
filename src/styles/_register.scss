@@ -1,0 +1,246 @@
+// =============================================
+// REGISTER — Form Styles
+// =============================================
+
+.register {
+  padding: $space-20 0;
+  background: linear-gradient(180deg, $gray-50 0%, $green-pale 100%);
+
+  &__container {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 $space-5;
+
+    @media (min-width: $bp-md) {
+      padding: 0 $space-8;
+    }
+  }
+
+  &__header {
+    text-align: center;
+    margin-bottom: $space-10;
+
+    .section-subtitle {
+      margin: 0 auto;
+    }
+  }
+
+  &__card {
+    background-color: $white;
+    border: 1px solid $border-color;
+    border-radius: $radius-2xl;
+    padding: $space-8;
+    box-shadow: $shadow-xl;
+
+    @media (min-width: $bp-md) {
+      padding: $space-10 $space-12;
+    }
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: $space-5;
+  }
+
+  // =============================================
+  // SUCCESS MESSAGE
+  // =============================================
+
+  &__success {
+    text-align: center;
+    padding: $space-8 $space-4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-4;
+  }
+
+  &__success-icon {
+    font-size: 3rem;
+    line-height: 1;
+  }
+
+  &__success-title {
+    font-size: $font-size-2xl;
+    font-weight: $font-weight-bold;
+    color: $green-dark;
+  }
+
+  &__success-text {
+    font-size: $font-size-base;
+    color: $text-secondary;
+    line-height: $line-height-relaxed;
+    max-width: 420px;
+  }
+
+  &__success-note {
+    font-size: $font-size-sm;
+    color: $text-muted;
+    padding: $space-3 $space-4;
+    background-color: $green-pale;
+    border-radius: $radius-lg;
+    border-left: 3px solid $green-base;
+  }
+}
+
+// =============================================
+// FORM ELEMENTS
+// =============================================
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: $space-2;
+}
+
+.form-label {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $gray-700;
+
+  .required {
+    color: #EF4444;
+    margin-left: 2px;
+  }
+}
+
+.form-input {
+  width: 100%;
+  padding: $space-3 $space-4;
+  border: 1.5px solid $border-color;
+  border-radius: $radius-lg;
+  font-size: $font-size-base;
+  color: $text-primary;
+  background-color: $white;
+  transition: border-color $transition-fast, box-shadow $transition-fast;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+
+  &::placeholder {
+    color: $gray-400;
+  }
+
+  &:focus {
+    border-color: $green-base;
+    box-shadow: 0 0 0 3px rgba($green-base, 0.12);
+  }
+
+  &.is-invalid {
+    border-color: #EF4444;
+    box-shadow: 0 0 0 3px rgba(#EF4444, 0.10);
+  }
+}
+
+.form-select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236B7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right $space-4 center;
+  padding-right: $space-10;
+  cursor: pointer;
+
+  option {
+    color: $text-primary;
+  }
+}
+
+.form-error {
+  display: none;
+  font-size: $font-size-xs;
+  color: #EF4444;
+  font-weight: $font-weight-medium;
+
+  .form-group.has-error & {
+    display: block;
+  }
+}
+
+// =============================================
+// CHECKBOX CARDS
+// =============================================
+
+.checkbox-group {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $space-3;
+
+  @media (min-width: 400px) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.checkbox-card {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+  padding: $space-3 $space-4;
+  border: 1.5px solid $border-color;
+  border-radius: $radius-lg;
+  cursor: pointer;
+  transition: all $transition-fast;
+  position: relative;
+  background-color: $white;
+  user-select: none;
+
+  &:hover {
+    border-color: $green-light;
+    background-color: $green-pale;
+  }
+
+  &.selected {
+    border-color: $green-base;
+    background-color: $green-pale;
+    box-shadow: 0 0 0 1px $green-base;
+
+    .checkbox-card__tick {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .checkbox-card__label {
+      color: $green-dark;
+      font-weight: $font-weight-semibold;
+    }
+  }
+
+  &__input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+  }
+
+  &__icon {
+    font-size: 1.25rem;
+    line-height: 1;
+    flex-shrink: 0;
+  }
+
+  &__label {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-medium;
+    color: $text-secondary;
+    transition: color $transition-fast;
+    flex: 1;
+    line-height: $line-height-snug;
+  }
+
+  &__tick {
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    border-radius: $radius-full;
+    background-color: $green-base;
+    color: $white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: $font-weight-bold;
+    opacity: 0;
+    transform: scale(0.5);
+    transition: opacity $transition-fast, transform $transition-fast;
+  }
+}

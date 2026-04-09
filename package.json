@@ -1,0 +1,14 @@
+{
+  "name": "ustaz-ilmu-tuition",
+  "version": "1.0.0",
+  "description": "Laman web tuisyen Pengajian Islam SPM - Ustaz Zaim",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "sass": "^1.77.6",
+    "vite": "^5.3.1"
+  }
+}
