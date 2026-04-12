@@ -2,6 +2,9 @@
 // MAIN.JS — Ustaz Zaim Tuition Site
 // =============================================
 //https://script.google.com/macros/s/AKfycbyeyO39st9k6jPJ7Aw-4HD37CvoxN6J_y2i-nahFKUSKwHjFhu8FlVW7Nw9JrZlqMM8/exec
+
+import './navbar.js';
+
 // =============================================
 // 1. SMOOTH SCROLL — All anchor links
 // =============================================
@@ -18,25 +21,7 @@ document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
 });
 
 // =============================================
-// 2. NAVBAR — .scrolled class on scroll > 60px
-// =============================================
-
-const navbar = document.getElementById('navbar');
-
-function handleNavbarScroll() {
-  if (window.scrollY > 60) {
-    navbar.classList.add('scrolled');
-  } else {
-    navbar.classList.remove('scrolled');
-  }
-}
-
-window.addEventListener('scroll', handleNavbarScroll, { passive: true });
-// Run on load in case page is pre-scrolled
-handleNavbarScroll();
-
-// =============================================
-// 3. SUBJECT CHECKBOX CARDS — .selected toggle
+// 2. SUBJECT CHECKBOX CARDS — .selected toggle
 // =============================================
 
 document.querySelectorAll('.checkbox-card').forEach((card) => {
@@ -77,7 +62,7 @@ document.querySelectorAll('.checkbox-card').forEach((card) => {
 });
 
 // =============================================
-// 4. REGISTRATION FORM — Validation & Submit
+// 3. REGISTRATION FORM — Validation & Submit
 // =============================================
 
 const form = document.getElementById('registerForm');
@@ -244,7 +229,7 @@ if (form) {
 }
 
 // =============================================
-// 5. INTERSECTION OBSERVER — Subtle fade-in
+// 4. INTERSECTION OBSERVER — Subtle fade-in
 //    for section reveal on scroll
 // =============================================
 

@@ -59,15 +59,76 @@
     // filter: invert(1);
   }
 
-  &__actions {
+  &__hamburger {
     display: flex;
-    align-items: center;
-    gap: $space-3;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 24px;
+    height: 18px;
     margin-left: auto;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    flex-shrink: 0;
+
+    span {
+      display: block;
+      height: 2px;
+      background: $white;
+      border-radius: 2px;
+      transition: transform $transition-fast, opacity $transition-fast;
+      transform-origin: center;
+    }
+
+    &.is-active {
+      span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+      span:nth-child(2) { opacity: 0; }
+      span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+    }
+
+    @media (min-width: $bp-md) {
+      display: none;
+    }
+  }
+
+  &__actions {
+    // Mobile: hidden dropdown, shown when .is-open
+    display: none;
+    position: fixed;
+    top: $navbar-height;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: $space-3;
+    background-color: $green-dark;
+    padding: $space-5;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    z-index: 99;
+
+    &.is-open {
+      display: flex;
+    }
+
+    // Desktop: inline row
+    @media (min-width: $bp-md) {
+      display: flex;
+      position: static;
+      flex-direction: row;
+      align-items: center;
+      padding: 0;
+      box-shadow: none;
+      background-color: transparent;
+      gap: $space-3;
+      margin-left: auto;
+    }
   }
 
   &__quiz-link {
-    display: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     font-size: $font-size-sm;
     font-weight: $font-weight-semibold;
     color: rgba($white, 0.85);
@@ -81,11 +142,6 @@
       color: $white;
       background: rgba($white, 0.1);
       border-color: rgba($white, 0.6);
-    }
-
-    @media (min-width: $bp-sm) {
-      display: inline-flex;
-      align-items: center;
     }
   }
 
@@ -108,6 +164,10 @@
 
     &:active {
       transform: translateY(0);
+    }
+
+    @media (max-width: #{$bp-md - 1px}) {
+      width: 100%;
     }
 
     @media (min-width: $bp-md) {

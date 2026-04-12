@@ -2,6 +2,8 @@
 // GALLERY.JS — Carousel
 // =============================================
 
+import './navbar.js';
+
 const slides = document.querySelectorAll('.carousel__slide');
 const thumbnails = document.querySelectorAll('.carousel__thumb');
 const dotsContainer = document.getElementById('carouselDots');

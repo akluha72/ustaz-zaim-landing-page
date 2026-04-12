@@ -224,6 +224,10 @@
     grid-template-columns: 1fr 1fr;
     gap: $space-3;
     flex: 1;
+
+    @media (max-width: #{$bp-md - 1px}) {
+      grid-template-columns: 1fr;
+    }
   }
 
   // =============================================
