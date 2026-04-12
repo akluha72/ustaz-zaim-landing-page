@@ -18,7 +18,7 @@
   }
 
   &__container {
-    max-width: $container-max;
+    // max-width: $container-max;
     margin: 0 auto;
     height: 100%;
     padding: 0 $space-5;
@@ -52,10 +52,41 @@
   }
 
   &__brand-logo {
-    height: 60px;
+    height: 52px;
     width: auto;
     object-fit: contain;
-    filter: invert(1);
+    display: block;
+    // filter: invert(1);
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: $space-3;
+    margin-left: auto;
+  }
+
+  &__quiz-link {
+    display: none;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+    color: rgba($white, 0.85);
+    padding: $space-2 $space-4;
+    border-radius: $radius-lg;
+    border: 1px solid rgba($white, 0.3);
+    transition: all $transition-fast;
+    text-decoration: none;
+
+    &:hover {
+      color: $white;
+      background: rgba($white, 0.1);
+      border-color: rgba($white, 0.6);
+    }
+
+    @media (min-width: $bp-sm) {
+      display: inline-flex;
+      align-items: center;
+    }
   }
 
   &__cta {

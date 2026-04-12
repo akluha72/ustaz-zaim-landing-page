@@ -1,0 +1,60 @@
+// =============================================
+// WHATSAPP FLOATING BUTTON
+// =============================================
+
+.wa-float {
+  position: fixed;
+  bottom: $space-6;
+  right: $space-6;
+  z-index: 999;
+
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+
+  background-color: #25D366;
+  color: $white;
+  text-decoration: none;
+  padding: $space-3 $space-5;
+  border-radius: $radius-full;
+  box-shadow: 0 4px 20px rgba(#25D366, 0.45), $shadow-lg;
+
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  white-space: nowrap;
+
+  transition: transform $transition-base, box-shadow $transition-base, background-color $transition-base;
+
+  &:hover {
+    background-color: #1ebe5d;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 28px rgba(#25D366, 0.55), $shadow-xl;
+  }
+
+  &:active {
+    transform: translateY(-1px);
+  }
+
+  &__icon {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+  }
+
+  &__label {
+    @media (max-width: $bp-sm) {
+      display: none;
+    }
+  }
+
+  // On mobile — icon only, still round
+  @media (max-width: $bp-sm) {
+    padding: $space-4;
+    border-radius: $radius-full;
+
+    &__icon {
+      width: 26px;
+      height: 26px;
+    }
+  }
+}

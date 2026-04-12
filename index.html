@@ -1,440 +1,718 @@
 <!DOCTYPE html>
 <html lang="ms">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Kelas tuisyen Pengajian Islam SPM - Syariah Islamiyyah & Tasawwur Islam. Bersama Dar-alhikmah, pakar dalam bidang pengajian Islam." />
-    <title>Dar-alhikmah — Tuisyen Pengajian Islam SPM</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="src/styles/main.scss" />
-  </head>
-  <body>
 
-    <!-- ===== NAVBAR ===== -->
-    <nav class="navbar" id="navbar">
-      <div class="navbar__container">
-        <a href="#" class="navbar__brand">
-          <img src="src/assets/main-logo-navbar-removebg.png" alt="Dar-alhikmah" class="navbar__brand-logo" />
-        </a>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Kelas tuisyen Pengajian Islam SPM - Syariah Islamiyyah & Tasawwur Islam. Bersama Dar-alhikmah, pakar dalam bidang pengajian Islam." />
+  <title>Dar-alhikmah — Tuisyen Pengajian Islam SPM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/styles/main.scss" />
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__container">
+      <a href="#" class="navbar__brand">
+        <img src="src/assets/official-logo.png" alt="Dar-alhikmah" class="navbar__brand-logo" />
+      </a>
+      <div class="navbar__actions">
         <button class="navbar__cta" onclick="document.getElementById('daftar').scrollIntoView({behavior:'smooth'})">
           Daftar Sekarang
         </button>
+        <a href="gallery.html" class="navbar__quiz-link">Galeri</a>
+        <a href="quiz.html" class="navbar__quiz-link">Kuiz Percuma</a>
       </div>
-    </nav>
+    </div>
+  </nav>
 
-    <!-- ===== HERO ===== -->
-    <section class="hero" id="hero">
-      <div class="hero__container">
-        <div class="hero__badge">✦ Tuisyen SPM Pengajian Islam</div>
-        <h1 class="hero__headline">
-          Kuasai <span class="hero__highlight">Syariah &amp; Tasawwur</span><br />
-          Capai Gred A Bersama Dar-alhikmah
-        </h1>
-        <p class="hero__subtext">
-          Program tuisyen intensif khusus untuk pelajar SPM. Kaedah pengajaran yang mudah difahami, modul eksklusif, dan bimbingan peribadi untuk memastikan kejayaan anda.
-        </p>
-        <div class="hero__cta-group">
-          <button class="btn btn--primary" onclick="document.getElementById('daftar').scrollIntoView({behavior:'smooth'})">
-            Daftar Sekarang — Percuma
-          </button>
-          <a href="#kenapa-kami" class="btn btn--outline">Ketahui Lebih Lanjut</a>
-        </div>
-        <div class="hero__stats">
-          <div class="hero__stat">
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__container">
+      <!-- <div class="hero__badge">✦ Tuisyen SPM Pengajian Islam</div> -->
+      <img style="height: 100px; width: auto; margin:0 auto 30px" src="src/assets/official-logo.png" alt="Dar-alhikmah" class="main__brand-logo" />
+      <h1 class="hero__headline">
+        Kuasai <span class="hero__highlight">Pendidikan Agama</span><br />
+        Capai Gred A Bersama Dar-alhikmah
+      </h1>
+      <p class="hero__subtext">
+        Program tuisyen intensif khusus untuk pelajar SPM. Kaedah pengajaran yang mudah difahami, modul eksklusif, dan
+        bimbingan peribadi untuk memastikan kejayaan anda.
+      </p>
+      <div class="hero__cta-group">
+        <button class="btn btn--primary"
+          onclick="document.getElementById('daftar').scrollIntoView({behavior:'smooth'})">
+          Daftar Sekarang — Percuma
+        </button>
+        <a href="#kenapa-kami" class="btn btn--outline">Ketahui Lebih Lanjut</a>
+      </div>
+      <div class="hero__stats">
+        <!-- <div class="hero__stat">
             <span class="hero__stat-number">150+</span>
             <span class="hero__stat-label">Pelajar Aktif</span>
-          </div>
-          <div class="hero__stat-divider"></div>
-          <div class="hero__stat">
-            <span class="hero__stat-number">92%</span>
-            <span class="hero__stat-label">Kadar Gred A</span>
-          </div>
-          <div class="hero__stat-divider"></div>
-          <div class="hero__stat">
-            <span class="hero__stat-number">★ 5.0</span>
-            <span class="hero__stat-label">Penilaian Pelajar</span>
-          </div>
-          <div class="hero__stat-divider"></div>
-          <div class="hero__stat">
-            <span class="hero__stat-number">3 Tahun</span>
-            <span class="hero__stat-label">Pengalaman Mengajar</span>
-          </div>
+          </div> -->
+        <!-- <div class="hero__stat-divider"></div> -->
+        <div class="hero__stat">
+          <span class="hero__stat-number">92%</span>
+          <span class="hero__stat-label">Kadar Gred A</span>
+        </div>
+        <div class="hero__stat-divider"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-number">★ 5.0</span>
+          <span class="hero__stat-label">Penilaian Pelajar</span>
+        </div>
+        <div class="hero__stat-divider"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-number">3 Tahun</span>
+          <span class="hero__stat-label">Pengalaman Mengajar</span>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- ===== SUBJECTS ===== -->
-    <section class="subjects" id="subjek">
-      <div class="subjects__container">
-        <div class="subjects__header">
-          <p class="section-label">Subjek Ditawarkan</p>
-          <h2 class="section-title">Dua Subjek Utama SPM</h2>
-          <p class="section-subtitle">Pilih subjek yang anda perlukan atau daftar untuk kedua-duanya dengan harga khas</p>
-        </div>
-        <div class="subjects__grid">
-
-          <!-- Card 1: Syariah Islamiyyah -->
-          <div class="subject-card subject-card--featured">
-            <div class="subject-card__badge subject-card__badge--popular">Paling Popular</div>
-            <div class="subject-card__icon">📖</div>
-            <h3 class="subject-card__title">Syariah Islamiyyah</h3>
-            <p class="subject-card__desc">
-              Liputan menyeluruh merangkumi Fiqh, Usul Fiqh, Muamalat, Jenayat, dan Kekeluargaan Islam. Pendekatan sistematik untuk memahami hukum-hakam Islam.
-            </p>
-            <ul class="subject-card__list">
-              <li>Nota ringkas & skema jawapan</li>
-              <li>Latihan soalan tahun lepas</li>
-              <li>Sesi soal jawab intensif</li>
-              <li>Mock exam sebelum SPM</li>
-            </ul>
-            <button class="btn btn--primary btn--full" onclick="document.getElementById('daftar').scrollIntoView({behavior:'smooth'})">
-              Daftar Subjek Ini
-            </button>
-          </div>
-
-          <!-- Card 2: Tasawwur Islam -->
-          <div class="subject-card">
-            <div class="subject-card__icon">🌙</div>
-            <h3 class="subject-card__title">Tasawwur Islam</h3>
-            <p class="subject-card__desc">
-              Pemahaman mendalam tentang worldview Islam, falsafah, akidah, dan cara hidup Islam yang komprehensif sesuai untuk peperiksaan SPM.
-            </p>
-            <ul class="subject-card__list">
-              <li>Peta minda & carta alir</li>
-              <li>Teknik hafalan berkesan</li>
-              <li>Analisis soalan esei</li>
-              <li>Bimbingan penulisan jawapan</li>
-            </ul>
-            <button class="btn btn--outline-dark btn--full" onclick="document.getElementById('daftar').scrollIntoView({behavior:'smooth'})">
-              Daftar Subjek Ini
-            </button>
-          </div>
-
-        </div>
+  <!-- ===== SUBJECTS ===== -->
+  <section class="subjects" id="subjek">
+    <div class="subjects__container">
+      <div class="subjects__header">
+        <p class="section-label">Subjek Ditawarkan</p>
+        <h2 class="section-title">Dua Subjek Utama SPM</h2>
+        <p class="section-subtitle">Pilih subjek yang anda perlukan atau daftar untuk kedua-duanya dengan harga khas</p>
       </div>
-    </section>
+      <div class="subjects__grid">
 
-    <!-- ===== WHY US ===== -->
-    <section class="why-us" id="kenapa-kami">
-      <div class="why-us__container">
-        <div class="why-us__header">
-          <p class="section-label">Kelebihan Kami</p>
-          <h2 class="section-title">Kenapa Pilih Dar-alhikmah?</h2>
-          <p class="section-subtitle">Kami komited untuk memberikan pengalaman pembelajaran terbaik bagi setiap pelajar</p>
-        </div>
-        <div class="why-us__grid">
-
-          <div class="feature-item">
-            <div class="feature-item__icon">🎯</div>
-            <div class="feature-item__content">
-              <h4 class="feature-item__title">Fokus SPM 100%</h4>
-              <p class="feature-item__subtitle">Silibus diselaraskan sepenuhnya dengan format dan kehendak peperiksaan SPM terkini</p>
-            </div>
-          </div>
-
-          <div class="feature-item">
-            <div class="feature-item__icon">📝</div>
-            <div class="feature-item__content">
-              <h4 class="feature-item__title">Modul Eksklusif</h4>
-              <p class="feature-item__subtitle">Nota & soalan latihan disediakan khas oleh Dar-alhikmah berdasarkan pengalaman bertahun-tahun</p>
-            </div>
-          </div>
-
-          <div class="feature-item">
-            <div class="feature-item__icon">👥</div>
-            <div class="feature-item__content">
-              <h4 class="feature-item__title">Kelas Kecil & Peribadi</h4>
-              <p class="feature-item__subtitle">Bilangan pelajar terhad bagi memastikan setiap pelajar mendapat perhatian penuh</p>
-            </div>
-          </div>
-
-          <div class="feature-item">
-            <div class="feature-item__icon">💻</div>
-            <div class="feature-item__content">
-              <h4 class="feature-item__title">Pilihan Online & Fizikal</h4>
-              <p class="feature-item__subtitle">Fleksibel — belajar dari rumah secara atas talian atau hadir kelas secara bersemuka</p>
-            </div>
-          </div>
-
-          <div class="feature-item">
-            <div class="feature-item__icon">📊</div>
-            <div class="feature-item__content">
-              <h4 class="feature-item__title">Rekod Prestasi Terbukti</h4>
-              <p class="feature-item__subtitle">92% pelajar kami mencapai Gred A dalam SPM Pengajian Islam sejak tahun pertama beroperasi</p>
-            </div>
-          </div>
-
-          <div class="feature-item">
-            <div class="feature-item__icon">🤝</div>
-            <div class="feature-item__content">
-              <h4 class="feature-item__title">Sokongan Berterusan</h4>
-              <p class="feature-item__subtitle">Akses kepada Ustaz melalui WhatsApp untuk soal jawab di luar waktu kelas bila-bila masa</p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== MEET THE TUTOR ===== -->
-    <section class="tutor" id="ustaz">
-      <div class="tutor__container">
-        <div class="tutor__header">
-          <p class="section-label">Kenali Pengajar Anda</p>
-          <h2 class="section-title">Bersama Ustaz Yang Berpengalaman</h2>
+        <!-- Card 1: Syariah Islamiyyah -->
+        <div class="subject-card subject-card--featured">
+          <div class="subject-card__badge subject-card__badge--popular">Paling Popular</div>
+          <div class="subject-card__icon">📖</div>
+          <h3 class="subject-card__title">Syariah Islamiyyah</h3>
+          <p class="subject-card__desc">
+            Liputan menyeluruh merangkumi Fiqh, Usul Fiqh, Muamalat, Jenayat, dan Kekeluargaan Islam. Pendekatan
+            sistematik untuk memahami hukum-hakam Islam.
+          </p>
+          <ul class="subject-card__list">
+            <li>Nota ringkas & skema jawapan</li>
+            <li>Latihan soalan tahun lepas</li>
+            <li>Sesi soal jawab intensif</li>
+            <li>Mock exam sebelum SPM</li>
+          </ul>
+          <button class="btn btn--primary btn--full"
+            onclick="document.getElementById('daftar').scrollIntoView({behavior:'smooth'})">
+            Daftar Subjek Ini
+          </button>
         </div>
 
-        <div class="tutor__body">
-
-          <!-- Profile Card -->
-          <div class="tutor__profile">
-            <div class="tutor__avatar">
-              <div class="tutor__avatar-circle">
-                <img src="src/zaim-profile-picture.jpeg" alt="Dar-alhikmah" class="tutor__avatar-img" />
-              </div>
-            </div>
-            <h3 class="tutor__name">Dar-alhikmah</h3>
-            <p class="tutor__title">Pengajar Pengajian Islam SPM</p>
-            <div class="tutor__badges">
-              <span class="badge badge--green">Syariah Islamiyyah</span>
-              <span class="badge badge--teal">Tasawwur Islam</span>
-              <span class="badge badge--outline">SPM Expert</span>
-            </div>
-          </div>
-
-          <!-- Timeline -->
-          <div class="tutor__timeline">
-            <h4 class="tutor__timeline-heading">Latar Belakang &amp; Pengalaman</h4>
-
-            <div class="timeline">
-
-              <div class="timeline__item timeline__item--active">
-                <div class="timeline__dot">
-                  <span class="timeline__pulse"></span>
-                </div>
-                <div class="timeline__content">
-                  <span class="timeline__tag">Semasa</span>
-                  <h5 class="timeline__title">Ijazah Pengajian Islam / Syariah</h5>
-                  <p class="timeline__desc">Sedang melanjutkan pengajian di peringkat ijazah dalam bidang Pengajian Islam dan Syariah di universiti tempatan, Malaysia.</p>
-                </div>
-              </div>
-
-              <div class="timeline__item timeline__item--active">
-                <div class="timeline__dot">
-                  <span class="timeline__pulse"></span>
-                </div>
-                <div class="timeline__content">
-                  <span class="timeline__tag">2 Tahun</span>
-                  <h5 class="timeline__title">Pengalaman Mengajar SPM</h5>
-                  <p class="timeline__desc">Telah mengajar subjek Syariah Islamiyyah dan Tasawwur Islam kepada lebih 150 pelajar SPM dengan rekod pencapaian cemerlang.</p>
-                </div>
-              </div>
-
-              <div class="timeline__item">
-                <div class="timeline__dot"></div>
-                <div class="timeline__content">
-                  <span class="timeline__tag">Asas</span>
-                  <h5 class="timeline__title">Latar Belakang Sekolah Agama</h5>
-                  <p class="timeline__desc">Mendapat pendidikan agama yang kukuh dari sekolah agama sejak kecil, membentuk asas ilmu Islam yang mendalam dan menyeluruh.</p>
-                </div>
-              </div>
-
-            </div>
-          </div>
-
+        <!-- Card 2: Tasawwur Islam -->
+        <div class="subject-card">
+          <div class="subject-card__icon">🌙</div>
+          <h3 class="subject-card__title">Tasawwur Islam</h3>
+          <p class="subject-card__desc">
+            Pemahaman mendalam tentang worldview Islam, falsafah, akidah, dan cara hidup Islam yang komprehensif sesuai
+            untuk peperiksaan SPM.
+          </p>
+          <ul class="subject-card__list">
+            <li>Peta minda & carta alir</li>
+            <li>Teknik hafalan berkesan</li>
+            <li>Analisis soalan esei</li>
+            <li>Bimbingan penulisan jawapan</li>
+          </ul>
+          <button class="btn btn--outline-dark btn--full"
+            onclick="document.getElementById('daftar').scrollIntoView({behavior:'smooth'})">
+            Daftar Subjek Ini
+          </button>
         </div>
 
-        <!-- Credential Strip -->
-        <div class="tutor__credentials">
-          <div class="credential">
-            <span class="credential__number">150+</span>
-            <span class="credential__label">Pelajar Diajar</span>
-          </div>
-          <div class="credential">
-            <span class="credential__number">92%</span>
-            <span class="credential__label">Capai Gred A</span>
-          </div>
-          <div class="credential">
-            <span class="credential__number">3 Tahun</span>
-            <span class="credential__label">Mengajar SPM</span>
-          </div>
+        <div class="subject-card">
+          <div class="subject-card__icon">📖</div>
+          <h3 class="subject-card__title">Pendidikan Quran Sunnah</h3>
+          <p class="subject-card__desc">
+            Penguasaan ilmu Al-Quran dan Hadith secara menyeluruh merangkumi hafazan, tajwid, dan pemahaman sunnah
+            Rasulullah SAW sesuai untuk peperiksaan SPM.
+          </p>
+          <ul class="subject-card__list">
+            <li>Hafazan surah & hadith pilihan</li>
+            <li>Hukum tajwid & bacaan bertajwid</li>
+            <li>Teknik menjawab soalan esei & struktur</li>
+            <li>Ulasan & tafsiran ayat SPM</li>
+          </ul>
+          <button class="btn btn--outline-dark btn--full"
+            onclick="document.getElementById('daftar').scrollIntoView({behavior:'smooth'})">
+            Daftar Subjek Ini
+          </button>
+        </div>
+
+        <div class="subject-card">
+          <div class="subject-card__icon">🕌</div>
+          <h3 class="subject-card__title">Pendidikan Islam</h3>
+          <p class="subject-card__desc">
+            Pembelajaran Islam secara holistik merangkumi akidah, ibadah, sirah, dan akhlak Islam yang
+            komprehensif untuk membantu pelajar cemerlang dalam peperiksaan SPM.
+          </p>
+          <ul class="subject-card__list">
+            <li>Akidah, ibadah & akhlak Islam</li>
+            <li>Sirah Rasulullah SAW & tokoh Islam</li>
+            <li>Teknik menjawab soalan kertas 1 & 2</li>
+            <li>Latihan soalan peperiksaan lepas</li>
+          </ul>
+          <button class="btn btn--outline-dark btn--full"
+            onclick="document.getElementById('daftar').scrollIntoView({behavior:'smooth'})">
+            Daftar Subjek Ini
+          </button>
         </div>
 
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- ===== TESTIMONIALS ===== -->
-    <section class="testimonials" id="testimoni">
-      <div class="testimonials__container">
-        <div class="testimonials__header">
-          <p class="section-label">Apa Kata Mereka</p>
-          <h2 class="section-title">Testimoni Pelajar &amp; Ibu Bapa</h2>
-          <p class="section-subtitle">Kejayaan pelajar adalah kejayaan kami</p>
-        </div>
-        <div class="testimonials__grid">
-
-          <div class="testimonial-card">
-            <div class="testimonial-card__stars">★★★★★</div>
-            <blockquote class="testimonial-card__quote">
-              "Saya sangat berterima kasih kepada Ustaz kerana cara pengajaran yang sabar dan mudah difahami. Daripada tidak faham langsung tentang Syariah, sekarang saya berjaya dapat A+ dalam SPM. Nota yang disediakan pun sangat membantu!"
-            </blockquote>
-            <div class="testimonial-card__author">
-              <div class="testimonial-card__avatar">AM</div>
-              <div class="testimonial-card__info">
-                <span class="testimonial-card__name">Aisyah Maisarah</span>
-                <span class="testimonial-card__school">SMK Taman Melawati, Kuala Lumpur</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="testimonial-card">
-            <div class="testimonial-card__stars">★★★★★</div>
-            <blockquote class="testimonial-card__quote">
-              "Sebagai ibu bapa, saya risau anak saya tak faham Tasawwur Islam. Tapi selepas join kelas Dar-alhikmah, markah anak saya naik mendadak. Ustaz sangat dedikasi dan sentiasa balas soalan anak saya dalam WhatsApp. Sangat berbaloi!"
-            </blockquote>
-            <div class="testimonial-card__author">
-              <div class="testimonial-card__avatar">RH</div>
-              <div class="testimonial-card__info">
-                <span class="testimonial-card__name">Puan Rohani Hamid</span>
-                <span class="testimonial-card__school">Ibu Bapa Pelajar — SMK Subang Utama</span>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== REGISTRATION FORM ===== -->
-    <section class="register" id="daftar">
-      <div class="register__container">
-        <div class="register__header">
-          <p class="section-label">Pendaftaran</p>
-          <h2 class="section-title">Daftar Sekarang — Percuma!</h2>
-          <p class="section-subtitle">Isi borang di bawah dan kami akan menghubungi anda dalam masa 24 jam</p>
-        </div>
-
-        <div class="register__card">
-          <form class="register__form" id="registerForm" novalidate>
-
-            <div class="form-group">
-              <label class="form-label" for="nama">Nama Penuh <span class="required">*</span></label>
-              <input
-                class="form-input"
-                type="text"
-                id="nama"
-                name="nama"
-                placeholder="Contoh: Muhammad Izzat bin Ahmad"
-                autocomplete="name"
-              />
-              <span class="form-error" id="nama-error">Sila masukkan nama penuh anda.</span>
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" for="telefon">Nombor Telefon <span class="required">*</span></label>
-              <input
-                class="form-input"
-                type="tel"
-                id="telefon"
-                name="telefon"
-                placeholder="Contoh: 0123456789"
-                autocomplete="tel"
-              />
-              <span class="form-error" id="telefon-error">Sila masukkan nombor telefon yang sah.</span>
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" for="tingkatan">Tingkatan <span class="required">*</span></label>
-              <select class="form-input form-select" id="tingkatan" name="tingkatan">
-                <option value="">-- Pilih Tingkatan --</option>
-                <option value="4">Tingkatan 4</option>
-                <option value="5">Tingkatan 5</option>
-              </select>
-              <span class="form-error" id="tingkatan-error">Sila pilih tingkatan anda.</span>
-            </div>
-
-            <div class="form-group">
-              <label class="form-label">Subjek Pilihan <span class="required">*</span></label>
-              <div class="checkbox-group">
-                <label class="checkbox-card" id="checkbox-syariah">
-                  <input type="checkbox" name="subjek" value="syariah" class="checkbox-card__input" />
-                  <span class="checkbox-card__icon">📖</span>
-                  <span class="checkbox-card__label">Syariah Islamiyyah</span>
-                  <span class="checkbox-card__tick">✓</span>
-                </label>
-                <label class="checkbox-card" id="checkbox-tasawwur">
-                  <input type="checkbox" name="subjek" value="tasawwur" class="checkbox-card__input" />
-                  <span class="checkbox-card__icon">🌙</span>
-                  <span class="checkbox-card__label">Tasawwur Islam</span>
-                  <span class="checkbox-card__tick">✓</span>
-                </label>
-              </div>
-              <span class="form-error" id="subjek-error">Sila pilih sekurang-kurangnya satu subjek.</span>
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" for="lokasi">Lokasi / Daerah</label>
-              <input
-                class="form-input"
-                type="text"
-                id="lokasi"
-                name="lokasi"
-                placeholder="Contoh: Petaling Jaya, Selangor"
-                autocomplete="address-level2"
-              />
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" for="mod">Mod Kelas <span class="required">*</span></label>
-              <select class="form-input form-select" id="mod" name="mod">
-                <option value="">-- Pilih Mod Kelas --</option>
-                <option value="online">Online (Zoom / Google Meet)</option>
-                <option value="offline">Fizikal (Bersemuka)</option>
-                <option value="kedua-dua">Kedua-dua (Hibrid)</option>
-              </select>
-              <span class="form-error" id="mod-error">Sila pilih mod kelas yang dikehendaki.</span>
-            </div>
-
-            <button type="submit" class="btn btn--primary btn--full btn--large">
-              Hantar Pendaftaran
-            </button>
-
-          </form>
-
-          <!-- Success Message -->
-          <div class="register__success" id="successMessage" style="display:none;">
-            <div class="register__success-icon">✅</div>
-            <h3 class="register__success-title">Pendaftaran Berjaya!</h3>
-            <p class="register__success-text">
-              Terima kasih! Pendaftaran anda telah diterima. Kami akan menghubungi anda melalui nombor telefon yang diberikan dalam masa <strong>24 jam</strong> untuk maklumat lanjut mengenai kelas. Semoga berjaya dalam pelajaran anda! 🌟
-            </p>
-            <p class="register__success-note">
-              Sebarang pertanyaan, sila hubungi kami melalui WhatsApp.
-            </p>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ===== FOOTER ===== -->
-    <footer class="footer" id="footer">
-      <div class="footer__container">
-        <div class="footer__brand">
-          <span class="footer__brand-icon">☪</span>
-          <span class="footer__brand-name">Dar-alhikmah</span>
-        </div>
-        <p class="footer__tagline">Mendidik Generasi Muslim yang Berilmu &amp; Cemerlang</p>
-        <div class="footer__divider"></div>
-        <p class="footer__copy">
-          &copy; 2024 Dar-alhikmah. Hak Cipta Terpelihara. <br class="footer__break" />
-          Tuisyen Pengajian Islam SPM — Syariah Islamiyyah &amp; Tasawwur Islam
+  <!-- ===== WHY US ===== -->
+  <section class="why-us" id="kenapa-kami">
+    <div class="why-us__container">
+      <div class="why-us__header">
+        <p class="section-label">Kelebihan Kami</p>
+        <h2 class="section-title">Kenapa Pilih Dar-alhikmah?</h2>
+        <p class="section-subtitle">Kami komited untuk memberikan pengalaman pembelajaran terbaik bagi setiap pelajar
         </p>
       </div>
-    </footer>
+      <div class="why-us__grid">
 
-    <script type="module" src="src/main.js"></script>
-  </body>
+        <div class="feature-item">
+          <div class="feature-item__icon">🎯</div>
+          <div class="feature-item__content">
+            <h4 class="feature-item__title">Fokus SPM 100%</h4>
+            <p class="feature-item__subtitle">Silibus diselaraskan sepenuhnya dengan format dan kehendak peperiksaan SPM
+              terkini</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-item__icon">📝</div>
+          <div class="feature-item__content">
+            <h4 class="feature-item__title">Modul Eksklusif</h4>
+            <p class="feature-item__subtitle">Nota & soalan latihan disediakan khas oleh Dar-alhikmah berdasarkan
+              pengalaman bertahun-tahun</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-item__icon">👥</div>
+          <div class="feature-item__content">
+            <h4 class="feature-item__title">Kelas Kecil & Peribadi</h4>
+            <p class="feature-item__subtitle">Bilangan pelajar terhad bagi memastikan setiap pelajar mendapat perhatian
+              penuh</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-item__icon">💻</div>
+          <div class="feature-item__content">
+            <h4 class="feature-item__title">Pilihan Online & Fizikal</h4>
+            <p class="feature-item__subtitle">Fleksibel — belajar dari rumah secara atas talian atau hadir kelas secara
+              bersemuka</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-item__icon">📊</div>
+          <div class="feature-item__content">
+            <h4 class="feature-item__title">Rekod Prestasi Terbukti</h4>
+            <p class="feature-item__subtitle">92% pelajar kami mencapai Gred A dalam SPM Pengajian Islam sejak tahun
+              pertama beroperasi</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-item__icon">🤝</div>
+          <div class="feature-item__content">
+            <h4 class="feature-item__title">Sokongan Berterusan</h4>
+            <p class="feature-item__subtitle">Akses kepada Ustaz melalui WhatsApp untuk soal jawab di luar waktu kelas
+              bila-bila masa</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MEET THE TUTOR ===== -->
+  <section class="tutor" id="ustaz">
+    <div class="tutor__container">
+      <div class="tutor__header">
+        <p class="section-label">Kenali Pengajar Anda</p>
+        <h2 class="section-title">Bersama Ustaz Yang Berpengalaman</h2>
+      </div>
+
+      <div class="tutor__body">
+
+        <!-- Profile Card -->
+        <div class="tutor__profile">
+          <div class="tutor__avatar">
+            <div class="tutor__avatar-circle">
+              <img src="src/assets/pp_zaim.jpeg" alt="Dar-alhikmah" class="tutor__avatar-img" />
+            </div>
+          </div>
+          <h3 class="tutor__name">Dar-alhikmah</h3>
+          <p class="tutor__title">Pengajar Pengajian Islam SPM</p>
+          <div class="tutor__badges">
+            <span class="badge badge--teal">Tasawwur Islam</span>
+            <span class="badge badge--teal">Syariah Islamiyyah</span>
+            <span class="badge badge--teal">Pendidikan Agama Islam</span>
+            <span class="badge badge--teal">Pendidikan Al Quran Sunnah</span>
+
+          </div>
+        </div>
+
+        <!-- Timeline -->
+        <div class="tutor__timeline">
+          <h4 class="tutor__timeline-heading">Latar Belakang &amp; Pengalaman</h4>
+
+          <div class="timeline">
+
+            <div class="timeline__item timeline__item--active">
+              <div class="timeline__dot">
+                <span class="timeline__pulse"></span>
+              </div>
+              <div class="timeline__content">
+                <span class="timeline__tag">Semasa</span>
+                <h5 class="timeline__title">Ijazah Pengajian Islam / Syariah</h5>
+                <p class="timeline__desc">Sedang melanjutkan pengajian di peringkat ijazah dalam bidang Pengajian Islam
+                  dan Syariah di universiti tempatan, Malaysia.</p>
+              </div>
+            </div>
+
+            <div class="timeline__item timeline__item--active">
+              <div class="timeline__dot">
+                <span class="timeline__pulse"></span>
+              </div>
+              <div class="timeline__content">
+                <span class="timeline__tag">2 Tahun</span>
+                <h5 class="timeline__title">Pengalaman Mengajar SPM</h5>
+                <p class="timeline__desc">Telah mengajar subjek Syariah Islamiyyah dan Tasawwur Islam kepada lebih 150
+                  pelajar SPM dengan rekod pencapaian cemerlang.</p>
+              </div>
+            </div>
+
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <span class="timeline__tag">Asas</span>
+                <h5 class="timeline__title">Latar Belakang Sekolah Agama</h5>
+                <p class="timeline__desc">Mendapat pendidikan agama yang kukuh dari sekolah agama sejak kecil, membentuk
+                  asas ilmu Islam yang mendalam dan menyeluruh.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Credential Strip -->
+      <div class="tutor__credentials">
+        <div class="credential">
+          <span class="credential__number">231</span>
+          <span class="credential__label">Pelajar yang telah Diajar</span>
+        </div>
+        <div class="credential">
+          <span class="credential__number">92%</span>
+          <span class="credential__label">Capai Gred A</span>
+        </div>
+        <div class="credential">
+          <span class="credential__number">3 Tahun</span>
+          <span class="credential__label">Mengajar SPM</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials" id="testimoni">
+    <div class="testimonials__container">
+      <div class="testimonials__header">
+        <p class="section-label">Apa Kata Mereka</p>
+        <h2 class="section-title">Testimoni Pelajar &amp; Ibu Bapa</h2>
+        <p class="section-subtitle">Kejayaan pelajar adalah kejayaan kami</p>
+      </div>
+      <div class="testimonials__grid">
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <blockquote class="testimonial-card__quote">
+            "Saya sangat berterima kasih kepada Ustaz kerana cara pengajaran yang sabar dan mudah difahami. Daripada
+            tidak faham langsung tentang Syariah, sekarang saya berjaya dapat A+ dalam SPM. Nota yang disediakan pun
+            sangat membantu!"
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">AM</div>
+            <div class="testimonial-card__info">
+              <span class="testimonial-card__name">Aisyah Maisarah</span>
+              <span class="testimonial-card__school">SMK Taman Melawati, Kuala Lumpur</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <blockquote class="testimonial-card__quote">
+            "Sebagai ibu bapa, saya risau anak saya tak faham Tasawwur Islam. Tapi selepas join kelas Dar-alhikmah,
+            markah anak saya naik mendadak. Ustaz sangat dedikasi dan sentiasa balas soalan anak saya dalam WhatsApp.
+            Sangat berbaloi!"
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">RH</div>
+            <div class="testimonial-card__info">
+              <span class="testimonial-card__name">Puan Rohani Hamid</span>
+              <span class="testimonial-card__school">Ibu Bapa Pelajar — SMK Subang Utama</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING & SCHEDULE ===== -->
+  <section class="pricing" id="harga">
+    <div class="pricing__container">
+
+      <div class="pricing__header">
+        <p class="section-label">Harga &amp; Jadual</p>
+        <h2 class="section-title">Yuran &amp; Waktu Kelas</h2>
+        <p class="section-subtitle">Yuran berpatutan dengan kualiti pengajaran terbaik. Daftar lebih awal untuk mendapat
+          tempat!</p>
+      </div>
+
+      <!-- Senarai Harga — Full Width Horizontal -->
+      <div class="pricing-card pricing-card--list">
+        <div class="pricing-card__list-left">
+          <p class="pricing-card__session">Setiap Subjek</p>
+          <h3 class="pricing-card__title">Senarai Harga</h3>
+          <div class="pricing-card__price">
+            <span class="pricing-card__currency">RM</span>
+            <span class="pricing-card__amount">120</span>
+            <span class="pricing-card__period">/ subjek</span>
+          </div>
+          <p class="pricing-card__per">RM 15/sesi &nbsp;·&nbsp; 8 sesi/bulan</p>
+          <button class="btn btn--outline-dark"
+            onclick="document.getElementById('daftar').scrollIntoView({behavior:'smooth'})">
+            Daftar Sekarang
+          </button>
+        </div>
+        <ul class="pricing-card__list-slots">
+          <li class="pricing-card__slot">
+            <span class="pricing-card__slot-icon">📖</span>
+            <div class="pricing-card__slot-info">
+              <span class="pricing-card__slot-subject">Syariah Islamiyyah</span>
+              <span class="pricing-card__slot-time">2:00PM – 3:00PM</span>
+            </div>
+          </li>
+          <li class="pricing-card__slot">
+            <span class="pricing-card__slot-icon">📿</span>
+            <div class="pricing-card__slot-info">
+              <span class="pricing-card__slot-subject">Pendidikan Quran Sunnah</span>
+              <span class="pricing-card__slot-time">3:00PM – 4:00PM</span>
+            </div>
+          </li>
+          <li class="pricing-card__slot">
+            <span class="pricing-card__slot-icon">🕌</span>
+            <div class="pricing-card__slot-info">
+              <span class="pricing-card__slot-subject">Pendidikan Agama Islam</span>
+              <span class="pricing-card__slot-time">8:00PM – 9:00PM</span>
+            </div>
+          </li>
+          <li class="pricing-card__slot">
+            <span class="pricing-card__slot-icon">🌙</span>
+            <div class="pricing-card__slot-info">
+              <span class="pricing-card__slot-subject">Tasawwur Islam</span>
+              <span class="pricing-card__slot-time">9:00PM – 10:00PM</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Pricing Cards -->
+      <div class="pricing__grid">
+
+        <!-- Petang -->
+        <div class="pricing-card">
+          <div class="pricing-card__header">
+            <p class="pricing-card__session">Sesi Petang</p>
+            <h3 class="pricing-card__title">PSI &amp; PQS</h3>
+            <div class="pricing-card__price">
+              <span class="pricing-card__currency">RM</span>
+              <span class="pricing-card__amount">240</span>
+              <span class="pricing-card__period">/ bulan</span>
+            </div>
+            <p class="pricing-card__per">2 subjek &nbsp;·&nbsp; RM 15/sesi × 8 sesi</p>
+          </div>
+          <ul class="pricing-card__schedule">
+            <li class="pricing-card__slot">
+              <span class="pricing-card__slot-icon">📖</span>
+              <div class="pricing-card__slot-info">
+                <span class="pricing-card__slot-subject">Syariah Islamiyyah</span>
+                <span class="pricing-card__slot-time">2:00PM – 3:00PM</span>
+              </div>
+            </li>
+            <li class="pricing-card__slot">
+              <span class="pricing-card__slot-icon">📿</span>
+              <div class="pricing-card__slot-info">
+                <span class="pricing-card__slot-subject">Pendidikan Quran Sunnah</span>
+                <span class="pricing-card__slot-time">3:00PM – 4:00PM</span>
+              </div>
+            </li>
+          </ul>
+          <button class="btn btn--outline-dark btn--full"
+            onclick="document.getElementById('daftar').scrollIntoView({behavior:'smooth'})">
+            Daftar Sesi Petang
+          </button>
+        </div>
+
+        <!-- Malam -->
+        <div class="pricing-card">
+          <div class="pricing-card__header">
+            <p class="pricing-card__session">Sesi Malam</p>
+            <h3 class="pricing-card__title">PAI &amp; TSI</h3>
+            <div class="pricing-card__price">
+              <span class="pricing-card__currency">RM</span>
+              <span class="pricing-card__amount">240</span>
+              <span class="pricing-card__period">/ bulan</span>
+            </div>
+            <p class="pricing-card__per">2 subjek &nbsp;·&nbsp; RM 15/sesi × 8 sesi</p>
+          </div>
+          <ul class="pricing-card__schedule">
+            <li class="pricing-card__slot">
+              <span class="pricing-card__slot-icon">🕌</span>
+              <div class="pricing-card__slot-info">
+                <span class="pricing-card__slot-subject">Pendidikan Agama Islam</span>
+                <span class="pricing-card__slot-time">8:00PM – 9:00PM</span>
+              </div>
+            </li>
+            <li class="pricing-card__slot">
+              <span class="pricing-card__slot-icon">🌙</span>
+              <div class="pricing-card__slot-info">
+                <span class="pricing-card__slot-subject">Tasawwur Islam</span>
+                <span class="pricing-card__slot-time">9:00PM – 10:00PM</span>
+              </div>
+            </li>
+          </ul>
+          <button class="btn btn--outline-dark btn--full"
+            onclick="document.getElementById('daftar').scrollIntoView({behavior:'smooth'})">
+            Daftar Sesi Malam
+          </button>
+        </div>
+
+        <!-- Combo — Paling Popular -->
+        <div class="pricing-card pricing-card--featured">
+          <div class="pricing-card__badge">Paling Popular</div>
+          <div class="pricing-card__header">
+            <p class="pricing-card__session">Combo Petang + Malam</p>
+            <h3 class="pricing-card__title">4 Subjek</h3>
+            <div class="pricing-card__price">
+              <span class="pricing-card__currency">RM</span>
+              <span class="pricing-card__amount">400</span>
+              <span class="pricing-card__period">/ bulan</span>
+            </div>
+            <p class="pricing-card__per">
+              <span class="pricing-card__strike">RM 480</span>&nbsp; jimat RM 80
+            </p>
+          </div>
+          <ul class="pricing-card__schedule">
+            <li class="pricing-card__slot">
+              <span class="pricing-card__slot-icon">📖</span>
+              <div class="pricing-card__slot-info">
+                <span class="pricing-card__slot-subject">Syariah Islamiyyah</span>
+                <span class="pricing-card__slot-time">2:00PM – 3:00PM</span>
+              </div>
+            </li>
+            <li class="pricing-card__slot">
+              <span class="pricing-card__slot-icon">📿</span>
+              <div class="pricing-card__slot-info">
+                <span class="pricing-card__slot-subject">Pendidikan Quran Sunnah</span>
+                <span class="pricing-card__slot-time">3:00PM – 4:00PM</span>
+              </div>
+            </li>
+            <li class="pricing-card__slot">
+              <span class="pricing-card__slot-icon">🕌</span>
+              <div class="pricing-card__slot-info">
+                <span class="pricing-card__slot-subject">Pendidikan Agama Islam</span>
+                <span class="pricing-card__slot-time">8:00PM – 9:00PM</span>
+              </div>
+            </li>
+            <li class="pricing-card__slot">
+              <span class="pricing-card__slot-icon">🌙</span>
+              <div class="pricing-card__slot-info">
+                <span class="pricing-card__slot-subject">Tasawwur Islam</span>
+                <span class="pricing-card__slot-time">9:00PM – 10:00PM</span>
+              </div>
+            </li>
+          </ul>
+          <button class="btn btn--primary btn--full"
+            onclick="document.getElementById('daftar').scrollIntoView({behavior:'smooth'})">
+            Daftar Combo Sekarang
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== REGISTRATION FORM ===== -->
+  <section class="register" id="daftar">
+    <div class="register__container">
+      <div class="register__header">
+        <p class="section-label">Pendaftaran</p>
+        <h2 class="section-title">Daftar Sekarang — Percuma!</h2>
+        <p class="section-subtitle">Isi borang di bawah dan kami akan menghubungi anda dalam masa 24 jam</p>
+      </div>
+
+      <div class="register__card">
+        <form class="register__form" id="registerForm" novalidate>
+
+          <div class="form-group">
+            <label class="form-label" for="nama">Nama Penuh <span class="required">*</span></label>
+            <input class="form-input" type="text" id="nama" name="nama" placeholder="Contoh: Muhammad Izzat bin Ahmad"
+              autocomplete="name" />
+            <span class="form-error" id="nama-error">Sila masukkan nama penuh anda.</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="telefon">Nombor Telefon <span class="required">*</span></label>
+            <input class="form-input" type="tel" id="telefon" name="telefon" placeholder="Contoh: 0123456789"
+              autocomplete="tel" />
+            <span class="form-error" id="telefon-error">Sila masukkan nombor telefon yang sah.</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="tingkatan">Tingkatan <span class="required">*</span></label>
+            <select class="form-input form-select" id="tingkatan" name="tingkatan">
+              <option value="">-- Pilih Tingkatan --</option>
+              <option value="4">Tingkatan 4</option>
+              <option value="5">Tingkatan 5</option>
+            </select>
+            <span class="form-error" id="tingkatan-error">Sila pilih tingkatan anda.</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="negeri">Kawasan / Negeri <span class="required">*</span></label>
+            <select class="form-input form-select" id="negeri" name="negeri">
+              <option value="">-- Pilih Negeri --</option>
+              <option value="Johor">Johor</option>
+              <option value="Kedah">Kedah</option>
+              <option value="Kelantan">Kelantan</option>
+              <option value="Melaka">Melaka</option>
+              <option value="Negeri Sembilan">Negeri Sembilan</option>
+              <option value="Pahang">Pahang</option>
+              <option value="Perak">Perak</option>
+              <option value="Perlis">Perlis</option>
+              <option value="Pulau Pinang">Pulau Pinang</option>
+              <option value="Sabah">Sabah</option>
+              <option value="Sarawak">Sarawak</option>
+              <option value="Selangor">Selangor</option>
+              <option value="Terengganu">Terengganu</option>
+              <option value="W.P. Kuala Lumpur">W.P. Kuala Lumpur</option>
+              <option value="W.P. Labuan">W.P. Labuan</option>
+              <option value="W.P. Putrajaya">W.P. Putrajaya</option>
+            </select>
+            <span class="form-error" id="negeri-error">Sila pilih negeri anda.</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Subjek Pilihan <span class="required">*</span></label>
+            <div class="session-info">
+              <span class="session-info__tag">📅 Jumaat, Sabtu &amp; Ahad sahaja</span>
+            </div>
+            <div class="checkbox-group">
+              <label class="checkbox-card" id="checkbox-syariah">
+                <input type="checkbox" name="subjek" value="syariah" class="checkbox-card__input" />
+                <span class="checkbox-card__icon">📖</span>
+                <span class="checkbox-card__label">Syariah Islamiyyah<br /><span class="checkbox-card__sublabel">2:00PM
+                    – 3:00PM</span></span>
+                <span class="checkbox-card__tick">✓</span>
+              </label>
+              <label class="checkbox-card" id="checkbox-pqs">
+                <input type="checkbox" name="subjek" value="pqs" class="checkbox-card__input" />
+                <span class="checkbox-card__icon">📿</span>
+                <span class="checkbox-card__label">Pendidikan Quran Sunnah<br /><span
+                    class="checkbox-card__sublabel">3:00PM – 4:00PM</span></span>
+                <span class="checkbox-card__tick">✓</span>
+              </label>
+              <label class="checkbox-card" id="checkbox-tasawwur">
+                <input type="checkbox" name="subjek" value="tasawwur" class="checkbox-card__input" />
+                <span class="checkbox-card__icon">🌙</span>
+                <span class="checkbox-card__label">Tasawwur Islam<br /><span class="checkbox-card__sublabel">9:00PM –
+                    10:00PM</span></span>
+                <span class="checkbox-card__tick">✓</span>
+              </label>
+              <label class="checkbox-card" id="checkbox-pi">
+                <input type="checkbox" name="subjek" value="pi" class="checkbox-card__input" />
+                <span class="checkbox-card__icon">🕌</span>
+                <span class="checkbox-card__label">Pendidikan Islam<br /><span class="checkbox-card__sublabel">8:00PM –
+                    9:00PM</span></span>
+                <span class="checkbox-card__tick">✓</span>
+              </label>
+
+            </div>
+            <span class="form-error" id="subjek-error">Sila pilih sekurang-kurangnya satu subjek.</span>
+          </div>
+
+          <input type="hidden" name="mod" value="online" />
+
+          <button type="submit" class="btn btn--primary btn--full btn--large">
+            Hantar Pendaftaran
+          </button>
+
+        </form>
+
+        <!-- Success Message -->
+        <div class="register__success" id="successMessage" style="display:none;">
+          <div class="register__success-icon">✅</div>
+          <h3 class="register__success-title">Pendaftaran Berjaya!</h3>
+          <p class="register__success-text">
+            Terima kasih! Pendaftaran anda telah diterima. Kami akan menghubungi anda melalui nombor telefon yang
+            diberikan dalam masa <strong>24 jam</strong> untuk maklumat lanjut mengenai kelas. Semoga berjaya dalam
+            pelajaran anda! 🌟
+          </p>
+          <p class="register__success-note">
+            Sebarang pertanyaan, sila hubungi kami melalui WhatsApp.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer__container">
+      <div class="footer__brand">
+        <span class="footer__brand-icon">☪</span>
+        <span class="footer__brand-name">Dar-alhikmah</span>
+      </div>
+      <p class="footer__tagline">Mendidik Generasi Muslim yang Berilmu &amp; Cemerlang</p>
+      <div class="footer__divider"></div>
+      <p class="footer__copy">
+        &copy; 2024 Dar-alhikmah. Hak Cipta Terpelihara. <br class="footer__break" />
+        Tuisyen Pengajian Islam SPM — Syariah Islamiyyah &amp; Tasawwur Islam
+      </p>
+    </div>
+  </footer>
+
+  <!-- ===== WHATSAPP FLOAT ===== -->
+  <a href="https://wa.me/60175420539?text=Assalamualaikum%2C%20saya%20ingin%20tahu%20lebih%20lanjut%20tentang%20kelas%20tuisyen%20Dar-alhikmah."
+    class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Hubungi kami di WhatsApp">
+    <svg class="wa-float__icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg>
+    <span class="wa-float__label">WhatsApp Kami</span>
+  </a>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+
 </html>

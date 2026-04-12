@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ms">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Galeri foto kelas tuisyen Dar-alhikmah — Pengajian Islam SPM." />
+    <title>Galeri — Dar-alhikmah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/main.scss" />
+  </head>
+  <body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+      <div class="navbar__container">
+        <a href="index.html" class="navbar__brand">
+          <img src="src/assets/main-logo-navbar-removebg.png" alt="Dar-alhikmah" class="navbar__brand-logo" />
+        </a>
+        <div class="navbar__actions">
+          <button class="navbar__cta" onclick="window.location.href='index.html#daftar'">
+            Daftar Sekarang
+          </button>
+          <a href="quiz.html" class="navbar__quiz-link">Kuiz Percuma</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===== GALLERY HERO ===== -->
+    <section class="gallery-hero">
+      <div class="gallery-hero__container">
+        <a href="index.html" class="quiz-back">← Kembali ke Laman Utama</a>
+        <h1 class="gallery-hero__title">Galeri Kelas</h1>
+        <p class="gallery-hero__subtitle">Sekilas pandang suasana pembelajaran di Dar-alhikmah</p>
+      </div>
+    </section>
+
+    <!-- ===== GALLERY SECTION ===== -->
+    <section class="gallery-section">
+      <div class="gallery-section__container">
+
+        <div class="carousel">
+
+          <!-- Main Track -->
+          <div class="carousel__track" id="carouselTrack">
+
+            <!-- Slide 1 -->
+            <div class="carousel__slide is-active">
+              <img src="src/assets/gallery/pic_1.jpeg" alt="Galeri Dar-alhikmah 1" />
+              <div class="carousel__caption">
+                <p class="carousel__caption-title">Suasana Kelas Dar-alhikmah</p>
+                <p class="carousel__caption-sub">Pembelajaran yang berfokus dan menyeronokkan</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel__slide">
+              <img src="src/assets/gallery/pic_2.jpeg" alt="Galeri Dar-alhikmah 2" />
+              <div class="carousel__caption">
+                <p class="carousel__caption-title">Sesi Bersama Pelajar</p>
+                <p class="carousel__caption-sub">Interaksi aktif antara pengajar dan pelajar</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel__slide">
+              <img src="src/assets/gallery/pic_3.jpeg" alt="Galeri Dar-alhikmah 3" />
+              <div class="carousel__caption">
+                <p class="carousel__caption-title">Aktiviti Pembelajaran</p>
+                <p class="carousel__caption-sub">Pelajar menguasai topik dengan penuh semangat</p>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel__slide">
+              <img src="src/assets/gallery/pic_4.jpeg" alt="Galeri Dar-alhikmah 4" />
+              <div class="carousel__caption">
+                <p class="carousel__caption-title">Kenangan Bersama</p>
+                <p class="carousel__caption-sub">Momen indah sepanjang perjalanan ilmu bersama Dar-alhikmah</p>
+              </div>
+            </div>
+
+            <!-- Arrow buttons -->
+            <button class="carousel__arrow carousel__arrow--prev" id="carouselPrev" aria-label="Slaid sebelum">&#8592;</button>
+            <button class="carousel__arrow carousel__arrow--next" id="carouselNext" aria-label="Slaid seterusnya">&#8594;</button>
+
+            <!-- Counter -->
+            <div class="carousel__counter" id="carouselCounter">1 / 4</div>
+          </div>
+
+          <!-- Dots -->
+          <div class="carousel__dots" id="carouselDots"></div>
+
+          <!-- Thumbnails -->
+          <div class="carousel__thumbs">
+            <button class="carousel__thumb is-active" aria-label="Slaid 1">
+              <img src="src/assets/gallery/pic_1.jpeg" alt="Thumbnail 1" />
+            </button>
+            <button class="carousel__thumb" aria-label="Slaid 2">
+              <img src="src/assets/gallery/pic_2.jpeg" alt="Thumbnail 2" />
+            </button>
+            <button class="carousel__thumb" aria-label="Slaid 3">
+              <img src="src/assets/gallery/pic_3.jpeg" alt="Thumbnail 3" />
+            </button>
+            <button class="carousel__thumb" aria-label="Slaid 4">
+              <img src="src/assets/gallery/pic_4.jpeg" alt="Thumbnail 4" />
+            </button>
+          </div>
+
+          <p class="carousel__hint">← Leret atau guna papan kekunci untuk navigasi →</p>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="footer">
+      <div class="footer__container">
+        <div class="footer__brand">
+          <span class="footer__brand-icon">☪</span>
+          <span class="footer__brand-name">Dar-alhikmah</span>
+        </div>
+        <p class="footer__tagline">Mendidik Generasi Muslim yang Berilmu &amp; Cemerlang</p>
+        <div class="footer__divider"></div>
+        <p class="footer__copy">
+          &copy; 2024 Dar-alhikmah. Hak Cipta Terpelihara. <br class="footer__break" />
+          Tuisyen Pengajian Islam SPM — Syariah Islamiyyah &amp; Tasawwur Islam
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="src/gallery.js"></script>
+  </body>
+</html>

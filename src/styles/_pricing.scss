@@ -1,0 +1,294 @@
+// =============================================
+// PRICING & SCHEDULE
+// =============================================
+
+.pricing {
+  padding: $space-20 0;
+  background: linear-gradient(135deg, $green-dark 0%, $green-mid 60%, $green-base 100%);
+
+  &__container {
+    max-width: $container-max;
+    margin: 0 auto;
+    padding: 0 $space-5;
+
+    @media (min-width: $bp-md) {
+      padding: 0 $space-8;
+    }
+  }
+
+  &__header {
+    text-align: center;
+    margin-bottom: $space-12;
+
+    .section-label {
+      color: $green-light;
+    }
+
+    .section-title {
+      color: $white;
+    }
+
+    .section-subtitle {
+      color: rgba($white, 0.8);
+      margin: 0 auto;
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $space-6;
+    margin-bottom: $space-6;
+
+    @media (min-width: $bp-md) {
+      grid-template-columns: repeat(3, 1fr);
+      align-items: start;
+    }
+  }
+
+  &__legend {
+    text-align: center;
+    margin-top: $space-8;
+    font-size: $font-size-sm;
+    color: rgba($white, 0.65);
+    font-weight: $font-weight-medium;
+    letter-spacing: 0.03em;
+  }
+}
+
+// =============================================
+// PRICING CARD
+// =============================================
+
+.pricing-card {
+  position: relative;
+  background: $white;
+  border: 2px solid $gray-200;
+  border-radius: $radius-2xl;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: $space-5;
+  padding: $space-6;
+  transition: box-shadow $transition-base, transform $transition-base;
+
+  &:hover {
+    box-shadow: $shadow-lg;
+    transform: translateY(-3px);
+  }
+
+  // Featured (night session)
+  &--featured {
+    border-color: $green-base;
+    box-shadow: $shadow-lg;
+
+    .pricing-card__header {
+      background: linear-gradient(135deg, $green-dark, $green-mid);
+      color: $white;
+      border-radius: $radius-xl;
+      padding: $space-5;
+      margin: 0 #{-$space-2};
+    }
+
+    .pricing-card__session {
+      color: rgba($white, 0.75);
+    }
+
+    .pricing-card__title {
+      color: $white;
+    }
+
+    .pricing-card__currency,
+    .pricing-card__amount {
+      color: $white;
+    }
+
+    .pricing-card__period {
+      color: rgba($white, 0.7);
+    }
+
+    .pricing-card__per {
+      color: rgba($white, 0.7);
+    }
+
+    .pricing-card__strike {
+      color: rgba($white, 0.5);
+    }
+  }
+
+  // Bundle
+  &--bundle {
+    background: $gray-50;
+    border-style: dashed;
+    border-color: $gray-300;
+  }
+
+  &__badge {
+    position: absolute;
+    top: $space-4;
+    right: $space-4;
+    background: $green-base;
+    color: $white;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-bold;
+    padding: $space-1 $space-3;
+    border-radius: $radius-full;
+    letter-spacing: 0.04em;
+  }
+
+  &__header {
+    display: flex;
+    flex-direction: column;
+    gap: $space-2;
+  }
+
+  &__session {
+    font-size: $font-size-xs;
+    font-weight: $font-weight-semibold;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: $green-base;
+  }
+
+  &__title {
+    font-size: $font-size-2xl;
+    font-weight: $font-weight-extrabold;
+    color: $text-primary;
+    line-height: $line-height-tight;
+  }
+
+  &__price {
+    display: flex;
+    align-items: baseline;
+    gap: $space-1;
+    margin-top: $space-2;
+  }
+
+  &__currency {
+    font-size: $font-size-lg;
+    font-weight: $font-weight-bold;
+    color: $green-dark;
+  }
+
+  &__amount {
+    font-size: 2.75rem;
+    font-weight: $font-weight-extrabold;
+    color: $green-dark;
+    line-height: 1;
+  }
+
+  &__period {
+    font-size: $font-size-base;
+    color: $text-muted;
+    font-weight: $font-weight-medium;
+  }
+
+  &__per {
+    font-size: $font-size-xs;
+    color: $text-muted;
+    font-weight: $font-weight-medium;
+  }
+
+  &__strike {
+    text-decoration: line-through;
+    opacity: 0.6;
+  }
+
+  // Horizontal full-width list card
+  &--list {
+    margin-bottom: $space-6;
+    display: flex;
+    flex-direction: column;
+    gap: $space-5;
+
+    @media (min-width: $bp-md) {
+      flex-direction: row;
+      align-items: center;
+      gap: $space-8;
+    }
+  }
+
+  &__list-left {
+    display: flex;
+    flex-direction: column;
+    gap: $space-2;
+    flex-shrink: 0;
+
+    .btn {
+      margin-top: $space-2;
+    }
+  }
+
+  &__list-slots {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: $space-3;
+    flex: 1;
+  }
+
+  // =============================================
+  // SCHEDULE SLOTS
+  // =============================================
+
+  &__schedule {
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+    flex: 1;
+  }
+
+  &__slot {
+    display: flex;
+    align-items: center;
+    gap: $space-3;
+    padding: $space-3 $space-4;
+    background: $gray-50;
+    border: 1px solid $gray-100;
+    border-radius: $radius-lg;
+
+    &--note {
+      background: $green-pale;
+      border-color: rgba($green-base, 0.2);
+    }
+  }
+
+  &__slot-icon {
+    font-size: 1.25rem;
+    flex-shrink: 0;
+    line-height: 1;
+  }
+
+  &__slot-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex: 1;
+    min-width: 0;
+  }
+
+  &__slot-subject {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+    color: $text-primary;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  &__slot-time {
+    font-size: $font-size-xs;
+    color: $green-base;
+    font-weight: $font-weight-semibold;
+  }
+
+  &__slot-days {
+    flex-shrink: 0;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-bold;
+    color: $white;
+    background: $green-base;
+    padding: 2px $space-2;
+    border-radius: $radius-full;
+    letter-spacing: 0.03em;
+  }
+}

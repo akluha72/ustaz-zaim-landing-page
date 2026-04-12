@@ -5,7 +5,9 @@
       "Bash(npm install:*)",
       "Bash(npx vite:*)",
       "Bash(curl -s http://localhost:5173/)",
-      "Read(//c/laragon/www/lutfi_zaim_tuition_page/**)"
+      "Read(//c/laragon/www/lutfi_zaim_tuition_page/**)",
+      "Bash(node -e \"const fs=require\\('fs'\\); ['quiz.html','src/quiz.js','src/styles/_quiz.scss'].forEach\\(f=>console.log\\(f, fs.existsSync\\(f\\)?'OK':'MISSING'\\)\\)\")",
+      "Bash(node --input-type=module)"
     ]
   }
 }

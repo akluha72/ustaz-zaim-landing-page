@@ -160,12 +160,43 @@
 // CHECKBOX CARDS
 // =============================================
 
+.session-group-label {
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: $gray-400;
+  margin-top: $space-3;
+  margin-bottom: $space-1;
+}
+
+.session-info {
+  margin-bottom: $space-1;
+
+  &__tag {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-1;
+    background-color: $green-pale;
+    color: $green-dark;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-semibold;
+    padding: $space-1 $space-3;
+    border-radius: $radius-full;
+    border: 1px solid rgba($green-base, 0.25);
+  }
+}
+
 .checkbox-group {
   display: grid;
   grid-template-columns: 1fr;
   gap: $space-3;
 
   @media (min-width: 400px) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  &--session {
     grid-template-columns: 1fr 1fr;
   }
 }
@@ -225,6 +256,13 @@
     transition: color $transition-fast;
     flex: 1;
     line-height: $line-height-snug;
+  }
+
+  &__sublabel {
+    font-size: $font-size-xs;
+    font-weight: $font-weight-semibold;
+    color: $green-base;
+    letter-spacing: 0.04em;
   }
 
   &__tick {
